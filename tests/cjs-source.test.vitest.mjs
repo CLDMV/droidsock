@@ -25,7 +25,7 @@ import { describe, expect, test } from "vitest";
 const require = createRequire(import.meta.url);
 
 describe("src/index.cjs", () => {
-	test("exports the factory itself, with no alias properties", () => {
+	test("exports the factory itself, with .default and the aliases on it", () => {
 		const cjs = require("../src/index.cjs");
 		// require(esm) runs under Node's own loader, so compare against the same instance of src/index.mjs.
 		const esm = require("../src/index.mjs");
@@ -33,8 +33,9 @@ describe("src/index.cjs", () => {
 		expect(typeof cjs).toBe("function");
 		expect(cjs).toBe(esm.default);
 		expect(cjs).toBe(esm.createDroidSock);
+		expect(cjs.default).toBe(cjs);
 		for (const name of ["createDroidSock", "DroidSock", "ADB", "AndroidDebugBridge"]) {
-			expect(cjs[name], name).toBeUndefined();
+			expect(cjs[name], name).toBe(cjs);
 		}
 	});
 });

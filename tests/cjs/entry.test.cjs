@@ -45,9 +45,11 @@ test("require() returns the same droidsock factory as import", async () => {
 	assert.equal(typeof droidsock, "function");
 	assert.equal(droidsock, esm.default);
 	assert.deepEqual(Object.keys(esm).sort(), ["ADB", "AndroidDebugBridge", "DroidSock", "createDroidSock", "default"]);
-	// The generic shim returns the one exported function and attaches nothing to it.
-	for (const name of aliases) assert.equal(droidsock[name], undefined, name);
-	assert.deepEqual(Object.keys(droidsock), []);
+	// The shim returns the one exported function with .default and every exported name set on it.
+	assert.equal(droidsock.default, droidsock);
+	for (const name of aliases) assert.equal(droidsock[name], droidsock, name);
+	const { ADB } = droidsock;
+	assert.equal(ADB, droidsock);
 });
 
 test('require("dist/index.cjs") returns the same function as the ESM default of dist/index.mjs and dist/droidsock.mjs', async () => {
@@ -61,7 +63,7 @@ test('require("dist/index.cjs") returns the same function as the ESM default of 
 	assert.equal(droidsock.name, "createDroidSock");
 });
 
-test("require() in a fresh process returns the factory with no alias properties", () => {
+test("require() in a fresh process returns the factory with .default and the aliases on it", () => {
 	for (const entry of ["./src/index.cjs", "./dist/index.cjs"]) {
 		const script = `
 			const x = require(${JSON.stringify(entry)});
@@ -69,8 +71,7 @@ test("require() in a fresh process returns the factory with no alias properties"
 				console.log(JSON.stringify({
 					type: typeof x,
 					same: x === esm.default && x === esm.createDroidSock,
-					aliases: ["createDroidSock", "DroidSock", "ADB", "AndroidDebugBridge"].map((n) => typeof x[n]),
-					keys: Object.keys(x)
+					aliases: ["default", "createDroidSock", "DroidSock", "ADB", "AndroidDebugBridge"].map((n) => x[n] === x)
 				}));
 			});
 		`;
@@ -79,8 +80,7 @@ test("require() in a fresh process returns the factory with no alias properties"
 		assert.deepEqual(JSON.parse(res.stdout), {
 			type: "function",
 			same: true,
-			aliases: ["undefined", "undefined", "undefined", "undefined"],
-			keys: []
+			aliases: [true, true, true, true, true]
 		});
 	}
 });
