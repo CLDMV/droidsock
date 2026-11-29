@@ -27,7 +27,7 @@ It talks to devices directly over TCP, with no `adb` binary or ADB server in bet
 
 ### Latest: v3.0.0 (November 2026)
 
-- **CommonJS entry is the generic shim** - `require("@cldmv/droidsock")` still returns the `createDroidSock` function, so `require(x)(...)` works, but the `createDroidSock`, `DroidSock`, `ADB` and `AndroidDebugBridge` properties are no longer attached to it. Call it directly, or use `import { ADB } from "@cldmv/droidsock"` ([#118](https://github.com/CLDMV/droidsock/pull/118)).
+- **CommonJS entry is the generic shim** - `require("@cldmv/droidsock")` still returns the `createDroidSock` function, so `require(x)(...)` works, and the `createDroidSock`, `DroidSock`, `ADB` and `AndroidDebugBridge` properties and `.default` are set on it, so destructuring works. Call it directly, or use `import { ADB } from "@cldmv/droidsock"` ([#118](https://github.com/CLDMV/droidsock/pull/118)).
 - **Superseded CI runs are cancelled** - `ci.yml` adopts the v4.46.0 concurrency block ([#119](https://github.com/CLDMV/droidsock/pull/119)).
 - [View full v3.0.0 Changelog](https://github.com/CLDMV/droidsock/blob/master/docs/changelog/v3/v3.0.0.md)
 
@@ -102,7 +102,7 @@ const logcat = device.logcat({
 await device.disconnect();
 ```
 
-CommonJS works the same way: `const droidsock = require("@cldmv/droidsock")` returns the same function, so `droidsock(...)` works directly. The `createDroidSock`, `DroidSock`, `ADB` and `AndroidDebugBridge` names are not attached to it; use `import { ADB } from "@cldmv/droidsock"` for the named exports.
+CommonJS works the same way: `const droidsock = require("@cldmv/droidsock")` returns the same function, so `droidsock(...)` works directly. The `createDroidSock`, `DroidSock`, `ADB` and `AndroidDebugBridge` names and `.default` are set on it, so `const { ADB } = require("@cldmv/droidsock")` works too.
 
 `@cldmv/droidsock/main` is a deprecated alias of `@cldmv/droidsock`: it exports the same functions and prints a `DeprecationWarning` (code `CLDMV_DROIDSOCK_MAIN`) once per process. Import `@cldmv/droidsock` instead; the alias is removed in the next major version.
 
