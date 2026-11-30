@@ -1,0 +1,1296 @@
+{
+	"version": 1,
+	"commit": "3ee61295269ab5c95beb83730b1d65411abc82f6",
+	"files": {
+		"src/api/auth.mjs": {
+			"getKeys": [
+				"tests/auth.test.vitest.mjs",
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs",
+				"tests/pairing.test.vitest.mjs"
+			],
+			"generateKeys": [
+				"tests/auth.test.vitest.mjs",
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs",
+				"tests/pairing.test.vitest.mjs"
+			],
+			"sign": [
+				"tests/auth.test.vitest.mjs",
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"buildPkcs1v15Block": [
+				"tests/auth.test.vitest.mjs",
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"validateAuth": [
+				"tests/auth.test.vitest.mjs"
+			],
+			"formatAdbPublicKey": [
+				"tests/auth.test.vitest.mjs",
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs",
+				"tests/pairing.test.vitest.mjs"
+			],
+			"base64UrlToBuf": [
+				"tests/auth.test.vitest.mjs",
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs",
+				"tests/pairing.test.vitest.mjs"
+			],
+			"writeSshString": [
+				"tests/auth.test.vitest.mjs",
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs",
+				"tests/pairing.test.vitest.mjs"
+			],
+			"getKeySizeFromPem": [
+				"tests/auth.test.vitest.mjs"
+			]
+		},
+		"src/api/config.mjs": {
+			"init": [
+				"tests/api-surface.test.vitest.mjs",
+				"tests/auth.test.vitest.mjs",
+				"tests/config.test.vitest.mjs",
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs",
+				"tests/discover.test.vitest.mjs",
+				"tests/pairing.test.vitest.mjs",
+				"tests/shell.test.vitest.mjs",
+				"tests/stream.test.vitest.mjs"
+			],
+			"get": [
+				"tests/api-surface.test.vitest.mjs",
+				"tests/auth.test.vitest.mjs",
+				"tests/config.test.vitest.mjs",
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs",
+				"tests/discover.test.vitest.mjs",
+				"tests/log.test.vitest.mjs",
+				"tests/pairing.test.vitest.mjs",
+				"tests/shell.test.vitest.mjs",
+				"tests/stream.test.vitest.mjs"
+			],
+			"set": [
+				"tests/config.test.vitest.mjs",
+				"tests/log.test.vitest.mjs"
+			],
+			"merge": [
+				"tests/config.test.vitest.mjs"
+			],
+			"(anonymous_4)": [
+				"tests/config.test.vitest.mjs"
+			],
+			"reset": [
+				"tests/config.test.vitest.mjs",
+				"tests/log.test.vitest.mjs"
+			],
+			"all": [
+				"tests/config.test.vitest.mjs"
+			],
+			"getApi": [
+				"tests/api-surface.test.vitest.mjs",
+				"tests/auth.test.vitest.mjs",
+				"tests/config.test.vitest.mjs",
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs",
+				"tests/discover.test.vitest.mjs",
+				"tests/pairing.test.vitest.mjs",
+				"tests/shell.test.vitest.mjs",
+				"tests/stream.test.vitest.mjs"
+			],
+			"getDefaults": [
+				"tests/config.test.vitest.mjs"
+			],
+			"validateConfig": [
+				"tests/config.test.vitest.mjs"
+			]
+		},
+		"src/api/connection.mjs": {
+			"create": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_1)": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_2)": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_3)": [],
+			"(anonymous_4)": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_5)": [],
+			"(anonymous_6)": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs"
+			],
+			"sendMessage": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"receiveMessage": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_9)": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_10)": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_11)": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"checksum": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			]
+		},
+		"src/api/device.mjs": {
+			"resolveReconnectPolicy": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"backoffDelay": [
+				"tests/device-lifecycle.test.vitest.mjs"
+			],
+			"resolveHeartbeatPolicy": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"isFatalConnectError": [
+				"tests/device-lifecycle.test.vitest.mjs"
+			],
+			"openSession": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_5)": [],
+			"buildDeviceLeaf": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"emit": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"stopHeartbeat": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"startHeartbeat": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_10)": [
+				"tests/device-lifecycle.test.vitest.mjs"
+			],
+			"cancelReconnect": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"establish": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_13)": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_14)": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"watchConnection": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_16)": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"scheduleReconnect": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_18)": [
+				"tests/device-lifecycle.test.vitest.mjs"
+			],
+			"assertReady": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_20)": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_21)": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_22)": [
+				"tests/device-lifecycle.test.vitest.mjs"
+			],
+			"(anonymous_23)": [
+				"tests/device-lifecycle.test.vitest.mjs"
+			],
+			"(anonymous_24)": [
+				"tests/device-lifecycle.test.vitest.mjs"
+			],
+			"(anonymous_25)": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_26)": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_27)": [
+				"tests/connection.test.vitest.mjs"
+			],
+			"(anonymous_28)": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_29)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_30)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_31)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_32)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_33)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_34)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_35)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_36)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_37)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_38)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_39)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_40)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_41)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_42)": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_43)": [
+				"tests/connection.test.vitest.mjs"
+			],
+			"(anonymous_44)": [
+				"tests/connection.test.vitest.mjs"
+			],
+			"(anonymous_45)": [
+				"tests/connection.test.vitest.mjs"
+			],
+			"(anonymous_46)": [
+				"tests/connection.test.vitest.mjs"
+			],
+			"(anonymous_47)": [
+				"tests/connection.test.vitest.mjs"
+			],
+			"(anonymous_48)": [
+				"tests/connection.test.vitest.mjs"
+			],
+			"(anonymous_49)": [
+				"tests/connection.test.vitest.mjs"
+			],
+			"(anonymous_50)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_51)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_52)": [
+				"tests/connection.test.vitest.mjs"
+			],
+			"(anonymous_53)": [
+				"tests/connection.test.vitest.mjs"
+			],
+			"(anonymous_54)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_55)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"(anonymous_56)": [
+				"tests/device.test.vitest.mjs"
+			],
+			"connect": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"disconnect": [
+				"tests/device.test.vitest.mjs"
+			],
+			"remove": [
+				"tests/device.test.vitest.mjs"
+			]
+		},
+		"src/api/devices.mjs": {
+			"deviceEntries": [
+				"tests/api-surface.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_1)": [
+				"tests/api-surface.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_2)": [
+				"tests/api-surface.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"list": [
+				"tests/api-surface.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"(anonymous_4)": [
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"get": [
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"disconnect": [
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs"
+			],
+			"remove": [
+				"tests/devices.test.vitest.mjs"
+			]
+		},
+		"src/api/discover.mjs": {
+			"ipv4ToBigInt": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_1)": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"bigIntToIpv4": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_3)": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"parseCidr": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"attemptConnect": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_6)": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_7)": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_8)": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_9)": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_10)": [],
+			"sweepPool": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"worker": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_13)": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_14)": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_15)": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"subnet": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"encodeDnsName": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_18)": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"decodeDnsName": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"readDnsRecord": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"parseDnsMessage": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"buildPtrQuery": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"isMulticastAddress": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"addressRank": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"ingestDnsRecords": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"mdns": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_27)": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_28)": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_29)": [],
+			"(anonymous_30)": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_31)": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_32)": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_33)": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_34)": [
+				"tests/discover.test.vitest.mjs"
+			],
+			"(anonymous_35)": [
+				"tests/discover.test.vitest.mjs"
+			]
+		},
+		"src/api/files.mjs": {
+			"assertValidMode": [
+				"tests/files.test.vitest.mjs"
+			],
+			"buildSyncFrame": [
+				"tests/files.test.vitest.mjs"
+			],
+			"createSyncFrameReader": [
+				"tests/files.test.vitest.mjs"
+			],
+			"drain": [
+				"tests/files.test.vitest.mjs"
+			],
+			"endWith": [
+				"tests/files.test.vitest.mjs"
+			],
+			"(anonymous_5)": [
+				"tests/files.test.vitest.mjs"
+			],
+			"(anonymous_6)": [
+				"tests/files.test.vitest.mjs"
+			],
+			"(anonymous_7)": [],
+			"next": [
+				"tests/files.test.vitest.mjs"
+			],
+			"(anonymous_9)": [],
+			"createListFrameReader": [
+				"tests/files.test.vitest.mjs"
+			],
+			"drain_2": [
+				"tests/files.test.vitest.mjs"
+			],
+			"endWith_2": [
+				"tests/files.test.vitest.mjs"
+			],
+			"(anonymous_13)": [
+				"tests/files.test.vitest.mjs"
+			],
+			"(anonymous_14)": [
+				"tests/files.test.vitest.mjs"
+			],
+			"(anonymous_15)": [
+				"tests/files.test.vitest.mjs"
+			],
+			"next_2": [
+				"tests/files.test.vitest.mjs"
+			],
+			"(anonymous_17)": [
+				"tests/files.test.vitest.mjs"
+			],
+			"createRawByteReader": [
+				"tests/files.test.vitest.mjs"
+			],
+			"drain_3": [
+				"tests/files.test.vitest.mjs"
+			],
+			"endWith_3": [
+				"tests/files.test.vitest.mjs"
+			],
+			"(anonymous_21)": [
+				"tests/files.test.vitest.mjs"
+			],
+			"(anonymous_22)": [
+				"tests/files.test.vitest.mjs"
+			],
+			"(anonymous_23)": [],
+			"readBytes": [
+				"tests/files.test.vitest.mjs"
+			],
+			"(anonymous_25)": [
+				"tests/files.test.vitest.mjs"
+			],
+			"parseStatV2Record": [
+				"tests/files.test.vitest.mjs"
+			],
+			"parseDentV2Tail": [
+				"tests/files.test.vitest.mjs"
+			],
+			"createListV2FrameReader": [
+				"tests/files.test.vitest.mjs"
+			],
+			"next_3": [
+				"tests/files.test.vitest.mjs"
+			],
+			"quitSyncStream": [
+				"tests/files.test.vitest.mjs"
+			],
+			"writeFully": [
+				"tests/files.test.vitest.mjs"
+			],
+			"push": [
+				"tests/files.test.vitest.mjs"
+			],
+			"pushV2": [
+				"tests/files.test.vitest.mjs"
+			],
+			"pull": [
+				"tests/files.test.vitest.mjs"
+			],
+			"pullV2": [
+				"tests/files.test.vitest.mjs"
+			],
+			"(anonymous_36)": [],
+			"listOverStream": [
+				"tests/files.test.vitest.mjs"
+			],
+			"listSync": [
+				"tests/files.test.vitest.mjs"
+			],
+			"listV2": [
+				"tests/files.test.vitest.mjs"
+			],
+			"listShell": [
+				"tests/files.test.vitest.mjs"
+			],
+			"list": [
+				"tests/files.test.vitest.mjs"
+			],
+			"stat": [
+				"tests/files.test.vitest.mjs"
+			],
+			"statV2": [
+				"tests/files.test.vitest.mjs"
+			],
+			"mkdir": [
+				"tests/files.test.vitest.mjs"
+			],
+			"remove": [
+				"tests/files.test.vitest.mjs"
+			],
+			"move": [
+				"tests/files.test.vitest.mjs"
+			],
+			"copy": [
+				"tests/files.test.vitest.mjs"
+			],
+			"chmod": [
+				"tests/files.test.vitest.mjs"
+			],
+			"diskUsage": [
+				"tests/files.test.vitest.mjs"
+			],
+			"find": [
+				"tests/files.test.vitest.mjs"
+			]
+		},
+		"src/api/forward.mjs": {
+			"start": [
+				"tests/forward.test.vitest.mjs"
+			],
+			"(anonymous_1)": [
+				"tests/forward.test.vitest.mjs"
+			],
+			"(anonymous_2)": [
+				"tests/forward.test.vitest.mjs"
+			],
+			"(anonymous_3)": [
+				"tests/forward.test.vitest.mjs"
+			],
+			"(anonymous_4)": [
+				"tests/forward.test.vitest.mjs"
+			],
+			"(anonymous_5)": [],
+			"(anonymous_6)": [
+				"tests/forward.test.vitest.mjs"
+			],
+			"(anonymous_7)": [
+				"tests/forward.test.vitest.mjs"
+			],
+			"(anonymous_8)": [
+				"tests/forward.test.vitest.mjs"
+			],
+			"(anonymous_9)": [
+				"tests/forward.test.vitest.mjs"
+			],
+			"(anonymous_10)": [
+				"tests/forward.test.vitest.mjs"
+			],
+			"(anonymous_11)": [
+				"tests/forward.test.vitest.mjs"
+			],
+			"close": [
+				"tests/forward.test.vitest.mjs"
+			],
+			"(anonymous_13)": [
+				"tests/forward.test.vitest.mjs"
+			],
+			"(anonymous_14)": [
+				"tests/forward.test.vitest.mjs"
+			]
+		},
+		"src/api/install.mjs": {
+			"classic": [
+				"tests/install.test.vitest.mjs"
+			],
+			"(anonymous_1)": [
+				"tests/install.test.vitest.mjs"
+			],
+			"streaming": [
+				"tests/install.test.vitest.mjs"
+			],
+			"(anonymous_3)": [
+				"tests/install.test.vitest.mjs"
+			],
+			"(anonymous_4)": [
+				"tests/install.test.vitest.mjs"
+			],
+			"(anonymous_5)": [
+				"tests/install.test.vitest.mjs"
+			],
+			"(anonymous_6)": [
+				"tests/install.test.vitest.mjs"
+			],
+			"(anonymous_7)": [
+				"tests/install.test.vitest.mjs"
+			]
+		},
+		"src/api/log.mjs": {
+			"getConfig": [
+				"tests/auth.test.vitest.mjs",
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs",
+				"tests/discover.test.vitest.mjs",
+				"tests/log.test.vitest.mjs",
+				"tests/pairing.test.vitest.mjs",
+				"tests/shell.test.vitest.mjs"
+			],
+			"getPrefix": [
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/log.test.vitest.mjs",
+				"tests/shell.test.vitest.mjs"
+			],
+			"debug": [
+				"tests/auth.test.vitest.mjs",
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs",
+				"tests/discover.test.vitest.mjs",
+				"tests/log.test.vitest.mjs",
+				"tests/pairing.test.vitest.mjs",
+				"tests/shell.test.vitest.mjs"
+			],
+			"verbose": [
+				"tests/log.test.vitest.mjs"
+			],
+			"info": [
+				"tests/log.test.vitest.mjs"
+			],
+			"warn": [
+				"tests/log.test.vitest.mjs"
+			],
+			"error": [
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/log.test.vitest.mjs"
+			],
+			"child": [
+				"tests/log.test.vitest.mjs"
+			],
+			"(anonymous_8)": [
+				"tests/log.test.vitest.mjs"
+			],
+			"(anonymous_9)": [
+				"tests/log.test.vitest.mjs"
+			],
+			"(anonymous_10)": [
+				"tests/log.test.vitest.mjs"
+			],
+			"(anonymous_11)": [
+				"tests/log.test.vitest.mjs"
+			],
+			"(anonymous_12)": [
+				"tests/log.test.vitest.mjs"
+			],
+			"getApi": [
+				"tests/log.test.vitest.mjs"
+			]
+		},
+		"src/api/pairing.mjs": {
+			"randomScalar": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"bytesToBigIntLE": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"hashPassword": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"passwordToScalar": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"generateSpakeMessage": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"computeSharedSecret": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"updateLengthPrefixed": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"deriveSessionKey": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"encodePairingPacket": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"createPacketReader": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"push": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"encodePeerInfo": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"decodePeerInfo": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"deriveAesKey": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"createMessageCipher": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"(anonymous_15)": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"encrypt": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"decrypt": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"certMatchesKey": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"getOrCreatePairingCert": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"pair": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"(anonymous_21)": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"(anonymous_22)": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"(anonymous_23)": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"(anonymous_24)": [],
+			"(anonymous_25)": [
+				"tests/pairing.test.vitest.mjs"
+			],
+			"(anonymous_26)": [
+				"tests/pairing.test.vitest.mjs"
+			]
+		},
+		"src/api/reboot.mjs": {
+			"execute": [
+				"tests/reboot.test.vitest.mjs"
+			]
+		},
+		"src/api/reverse.mjs": {
+			"assertOkayAck": [
+				"tests/reverse.test.vitest.mjs"
+			],
+			"start": [
+				"tests/reverse.test.vitest.mjs"
+			],
+			"(anonymous_2)": [
+				"tests/reverse.test.vitest.mjs"
+			],
+			"(anonymous_3)": [
+				"tests/reverse.test.vitest.mjs"
+			],
+			"(anonymous_4)": [
+				"tests/reverse.test.vitest.mjs"
+			],
+			"(anonymous_5)": [
+				"tests/reverse.test.vitest.mjs"
+			],
+			"(anonymous_6)": [],
+			"(anonymous_7)": [
+				"tests/reverse.test.vitest.mjs"
+			],
+			"(anonymous_8)": [
+				"tests/reverse.test.vitest.mjs"
+			],
+			"(anonymous_9)": [
+				"tests/reverse.test.vitest.mjs"
+			],
+			"(anonymous_10)": [],
+			"(anonymous_11)": [
+				"tests/reverse.test.vitest.mjs"
+			],
+			"(anonymous_12)": [
+				"tests/reverse.test.vitest.mjs"
+			],
+			"(anonymous_13)": [
+				"tests/reverse.test.vitest.mjs"
+			],
+			"close": [
+				"tests/reverse.test.vitest.mjs"
+			],
+			"(anonymous_15)": [
+				"tests/reverse.test.vitest.mjs"
+			],
+			"(anonymous_16)": [
+				"tests/reverse.test.vitest.mjs"
+			]
+		},
+		"src/api/shell.mjs": {
+			"execute": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_1)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_2)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_3)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_4)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_5)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"startStreaming": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"stop": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_8)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_9)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_10)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_11)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"startInteractive": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"sendInput": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"stop_2": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_15)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_16)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_17)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_18)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_19)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_20)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_21)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_22)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_23)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_24)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_25)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_26)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_27)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_28)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_29)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_30)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_31)": [
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_32)": [
+				"tests/shell.test.vitest.mjs"
+			]
+		},
+		"src/api/stream.mjs": {
+			"getCommandName": [
+				"tests/stream.test.vitest.mjs"
+			],
+			"create": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs",
+				"tests/stream.test.vitest.mjs"
+			],
+			"(anonymous_2)": [
+				"tests/stream.test.vitest.mjs"
+			],
+			"(anonymous_3)": [
+				"tests/stream.test.vitest.mjs"
+			],
+			"(anonymous_4)": [],
+			"openStream": [
+				"tests/stream.test.vitest.mjs"
+			],
+			"(anonymous_6)": [
+				"tests/stream.test.vitest.mjs"
+			],
+			"(anonymous_7)": [
+				"tests/stream.test.vitest.mjs"
+			],
+			"(anonymous_8)": [],
+			"handlePacket": [
+				"tests/stream.test.vitest.mjs"
+			],
+			"closeStream": [],
+			"constructor": [
+				"tests/stream.test.vitest.mjs"
+			],
+			"handleMessage": [
+				"tests/stream.test.vitest.mjs"
+			],
+			"write": [],
+			"close": [],
+			"sendMessage": [
+				"tests/stream.test.vitest.mjs"
+			],
+			"checksum": [
+				"tests/stream.test.vitest.mjs"
+			]
+		},
+		"src/api/utils.mjs": {
+			"parseProperties": [
+				"tests/utils.test.vitest.mjs"
+			],
+			"parseListing": [
+				"tests/files.test.vitest.mjs",
+				"tests/utils.test.vitest.mjs"
+			],
+			"(anonymous_2)": [
+				"tests/files.test.vitest.mjs",
+				"tests/utils.test.vitest.mjs"
+			],
+			"parseBattery": [
+				"tests/utils.test.vitest.mjs"
+			],
+			"formatBytes": [
+				"tests/utils.test.vitest.mjs"
+			],
+			"delay": [
+				"tests/utils.test.vitest.mjs"
+			],
+			"(anonymous_6)": [
+				"tests/utils.test.vitest.mjs"
+			],
+			"retry": [
+				"tests/utils.test.vitest.mjs"
+			],
+			"(anonymous_8)": [
+				"tests/utils.test.vitest.mjs"
+			],
+			"isValidIP": [
+				"tests/utils.test.vitest.mjs"
+			],
+			"(anonymous_10)": [
+				"tests/utils.test.vitest.mjs"
+			],
+			"isValidPort": [
+				"tests/devices.test.vitest.mjs",
+				"tests/discover.test.vitest.mjs",
+				"tests/utils.test.vitest.mjs"
+			],
+			"parseHostPort": [
+				"tests/devices.test.vitest.mjs",
+				"tests/utils.test.vitest.mjs"
+			],
+			"sanitizeKey": [
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs",
+				"tests/utils.test.vitest.mjs"
+			],
+			"escapeShell": [
+				"tests/utils.test.vitest.mjs"
+			],
+			"quoteShellArg": [
+				"tests/connection.test.vitest.mjs",
+				"tests/files.test.vitest.mjs",
+				"tests/shell.test.vitest.mjs",
+				"tests/utils.test.vitest.mjs"
+			],
+			"assertValidFlags": [
+				"tests/install.test.vitest.mjs",
+				"tests/shell.test.vitest.mjs"
+			],
+			"(anonymous_17)": [
+				"tests/install.test.vitest.mjs",
+				"tests/shell.test.vitest.mjs"
+			],
+			"ipv6ToBigInt": [
+				"tests/discover.test.vitest.mjs",
+				"tests/utils.test.vitest.mjs"
+			],
+			"bigIntToIpv6": [
+				"tests/discover.test.vitest.mjs",
+				"tests/utils.test.vitest.mjs"
+			],
+			"(anonymous_20)": [
+				"tests/discover.test.vitest.mjs",
+				"tests/utils.test.vitest.mjs"
+			],
+			"timeout": [
+				"tests/utils.test.vitest.mjs"
+			],
+			"(anonymous_22)": [
+				"tests/utils.test.vitest.mjs"
+			],
+			"(anonymous_23)": [
+				"tests/utils.test.vitest.mjs"
+			],
+			"withTimeout": [
+				"tests/utils.test.vitest.mjs"
+			]
+		},
+		"src/droidsock.mjs": {
+			"createDroidSock": [
+				"tests/api-surface.test.vitest.mjs",
+				"tests/auth.test.vitest.mjs",
+				"tests/config.test.vitest.mjs",
+				"tests/connection.test.vitest.mjs",
+				"tests/device-connection.test.vitest.mjs",
+				"tests/device-lifecycle.test.vitest.mjs",
+				"tests/device.test.vitest.mjs",
+				"tests/devices.test.vitest.mjs",
+				"tests/discover.test.vitest.mjs",
+				"tests/files.test.vitest.mjs",
+				"tests/forward.test.vitest.mjs",
+				"tests/install.test.vitest.mjs",
+				"tests/log.test.vitest.mjs",
+				"tests/main.test.vitest.mjs",
+				"tests/pairing.test.vitest.mjs",
+				"tests/reboot.test.vitest.mjs",
+				"tests/resolve.test.vitest.mjs",
+				"tests/reverse.test.vitest.mjs",
+				"tests/shell.test.vitest.mjs",
+				"tests/stream.test.vitest.mjs",
+				"tests/utils.test.vitest.mjs"
+			]
+		},
+		"src/index.mjs": {},
+		"src/main.mjs": {}
+	}
+}
