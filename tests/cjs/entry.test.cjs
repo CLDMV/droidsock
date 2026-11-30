@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/droidsock
- *	@Filename: /tests/cjs/entry.test.cjs
+ *	@Filename: tests/cjs/entry.test.cjs
  *	@Date: 2026-10-03T00:00:00-07:00 (1791010800)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-01T16:38:36-08:00 (1793579916)
+ *	@Last modified time: 2026-11-28T09:53:42-08:00 (1795888422)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -45,7 +45,11 @@ test("require() returns the same droidsock factory as import", async () => {
 	assert.equal(typeof droidsock, "function");
 	assert.equal(droidsock, esm.default);
 	assert.deepEqual(Object.keys(esm).sort(), ["ADB", "AndroidDebugBridge", "DroidSock", "createDroidSock", "default"]);
-	for (const name of aliases) assert.equal(droidsock[name], esm[name], name);
+	// The shim returns the one exported function with .default and every exported name set on it.
+	assert.equal(droidsock.default, droidsock);
+	for (const name of aliases) assert.equal(droidsock[name], droidsock, name);
+	const { ADB } = droidsock;
+	assert.equal(ADB, droidsock);
 });
 
 test('require("dist/index.cjs") returns the same function as the ESM default of dist/index.mjs and dist/droidsock.mjs', async () => {
@@ -57,6 +61,28 @@ test('require("dist/index.cjs") returns the same function as the ESM default of 
 	// index.mjs re-exports the factory directly, so the package default is createDroidSock itself.
 	assert.equal(esm.default, factory.default);
 	assert.equal(droidsock.name, "createDroidSock");
+});
+
+test("require() in a fresh process returns the factory with .default and the aliases on it", () => {
+	for (const entry of ["./src/index.cjs", "./dist/index.cjs"]) {
+		const script = `
+			const x = require(${JSON.stringify(entry)});
+			import(${JSON.stringify(entry.replace(".cjs", ".mjs"))}).then((esm) => {
+				console.log(JSON.stringify({
+					type: typeof x,
+					same: x === esm.default && x === esm.createDroidSock,
+					aliases: ["default", "createDroidSock", "DroidSock", "ADB", "AndroidDebugBridge"].map((n) => x[n] === x)
+				}));
+			});
+		`;
+		const res = spawnSync(process.execPath, ["--conditions=droidsock-dev", "-e", script], { cwd: root, encoding: "utf8" });
+		assert.equal(res.status, 0, res.stderr);
+		assert.deepEqual(JSON.parse(res.stdout), {
+			type: "function",
+			same: true,
+			aliases: [true, true, true, true, true]
+		});
+	}
 });
 
 test("dist/main.mjs re-exports dist/index.mjs and warns once", () => {

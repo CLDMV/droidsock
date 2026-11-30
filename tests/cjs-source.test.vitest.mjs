@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/droidsock
- *	@Filename: /tests/cjs-source.test.vitest.mjs
+ *	@Filename: tests/cjs-source.test.vitest.mjs
  *	@Date: 2026-11-01T12:11:08-08:00 (1793563868)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-01T12:12:57-08:00 (1793563977)
+ *	@Last modified time: 2026-11-28T09:53:42-08:00 (1795888422)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -25,15 +25,17 @@ import { describe, expect, test } from "vitest";
 const require = createRequire(import.meta.url);
 
 describe("src/index.cjs", () => {
-	test("exports the factory itself, with the named aliases as properties", async () => {
+	test("exports the factory itself, with .default and the aliases on it", () => {
 		const cjs = require("../src/index.cjs");
 		// require(esm) runs under Node's own loader, so compare against the same instance of src/index.mjs.
 		const esm = require("../src/index.mjs");
 
 		expect(typeof cjs).toBe("function");
 		expect(cjs).toBe(esm.default);
+		expect(cjs).toBe(esm.createDroidSock);
+		expect(cjs.default).toBe(cjs);
 		for (const name of ["createDroidSock", "DroidSock", "ADB", "AndroidDebugBridge"]) {
-			expect(cjs[name], name).toBe(esm[name]);
+			expect(cjs[name], name).toBe(cjs);
 		}
 	});
 });
