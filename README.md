@@ -25,11 +25,11 @@ It talks to devices directly over TCP, with no `adb` binary or ADB server in bet
 
 ## ✨ What's New
 
-### Latest: v3.0.0 (November 2026)
+### Latest: v2.3.0 (November 2026)
 
-- **CommonJS entry is the generic shim** - `require("@cldmv/droidsock")` still returns the `createDroidSock` function, so `require(x)(...)` works, and the `createDroidSock`, `DroidSock`, `ADB` and `AndroidDebugBridge` properties and `.default` are set on it, so destructuring works. Call it directly, or use `import { ADB } from "@cldmv/droidsock"` ([#118](https://github.com/CLDMV/droidsock/pull/118)).
+- **CommonJS entry is the generic shim** - `require("@cldmv/droidsock")` returns the same `createDroidSock` function as before, still carrying the `createDroidSock`, `DroidSock`, `ADB` and `AndroidDebugBridge` properties, and now `.default` as well, so destructuring keeps working ([#118](https://github.com/CLDMV/droidsock/pull/118), [#122](https://github.com/CLDMV/droidsock/pull/122)).
 - **Superseded CI runs are cancelled** - `ci.yml` adopts the v4.46.0 concurrency block ([#119](https://github.com/CLDMV/droidsock/pull/119)).
-- [View full v3.0.0 Changelog](https://github.com/CLDMV/droidsock/blob/master/docs/changelog/v3/v3.0.0.md)
+- [View full v2.3.0 Changelog](https://github.com/CLDMV/droidsock/blob/master/docs/changelog/v2/v2.3.0.md)
 
 ### Recent Releases
 
