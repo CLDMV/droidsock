@@ -27,7 +27,7 @@ It talks to devices directly over TCP, with no `adb` binary or ADB server in bet
 
 ### Latest: v2.3.1 (December 2026)
 
-- **Dev toolchain bump** - `@cldmv/configs` 1.7.0, `@cldmv/fix-headers` 2.6.4, `@cldmv/vitest-runner` 2.0.2 and Vitest 5.1.2, plus the `mark-implemented-dev` workflow and a `cla.yml` sync. Dev-only; the runtime code and dependencies are unchanged ([#126](https://github.com/CLDMV/droidsock/pull/126), [#128](https://github.com/CLDMV/droidsock/pull/128), [#132](https://github.com/CLDMV/droidsock/pull/132)).
+- **Dev toolchain bump** - `@cldmv/configs` 1.7.0, `@cldmv/fix-headers` 2.6.4, `@cldmv/vitest-runner` 2.1.0 and Vitest 5.1.2, plus the `mark-implemented-dev` workflow and a `cla.yml` sync. Dev-only; the runtime code and dependencies are unchanged ([#126](https://github.com/CLDMV/droidsock/pull/126), [#128](https://github.com/CLDMV/droidsock/pull/128), [#132](https://github.com/CLDMV/droidsock/pull/132), [#136](https://github.com/CLDMV/droidsock/pull/136)).
 - [View full v2.3.1 Changelog](https://github.com/CLDMV/droidsock/blob/master/docs/changelog/v2/v2.3.1.md)
 
 ### Recent Releases
