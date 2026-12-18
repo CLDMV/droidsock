@@ -25,17 +25,17 @@ It talks to devices directly over TCP, with no `adb` binary or ADB server in bet
 
 ## ✨ What's New
 
-### Latest: v2.3.1 (December 2026)
+### Latest: v2.3.2 (December 2026)
 
-- **Dev toolchain bump** - `@cldmv/configs` 1.7.0, `@cldmv/fix-headers` 2.6.4, `@cldmv/vitest-runner` 2.1.0 and Vitest 5.1.2, plus the `mark-implemented-dev` workflow and a `cla.yml` sync. Dev-only; the runtime code and dependencies are unchanged ([#126](https://github.com/CLDMV/droidsock/pull/126), [#128](https://github.com/CLDMV/droidsock/pull/128), [#132](https://github.com/CLDMV/droidsock/pull/132), [#136](https://github.com/CLDMV/droidsock/pull/136)).
-- [View full v2.3.1 Changelog](https://github.com/CLDMV/droidsock/blob/master/docs/changelog/v2/v2.3.1.md)
+- **Test runner bump, no runtime change** - `@cldmv/vitest-runner` moves to 2.2.2, which loads `flatted` from its own dependencies and passes a `--config` through to the coverage merge ([#139](https://github.com/CLDMV/droidsock/pull/139), [#140](https://github.com/CLDMV/droidsock/pull/140)). Dev dependency only; no runtime code changed.
+- [View full v2.3.2 Changelog](https://github.com/CLDMV/droidsock/blob/master/docs/changelog/v2/v2.3.2.md)
 
 ### Recent Releases
 
+- **v2.3.1** (December 2026) - dev toolchain bump and the `mark-implemented-dev` workflow; no runtime change ([Changelog](https://github.com/CLDMV/droidsock/blob/master/docs/changelog/v2/v2.3.1.md))
 - **v2.3.0** (November 2026) - CommonJS entry is the generic shim (`require()` result also carries `.default`); superseded CI runs are cancelled ([Changelog](https://github.com/CLDMV/droidsock/blob/master/docs/changelog/v2/v2.3.0.md))
 - **v2.2.1** (November 2026) - `@cldmv/slothlet` kept below 3.24.0 so `device.connect()` no longer throws `TypeError: Illegal invocation`; `npm run test:dist` runs the suite against the build ([Changelog](https://github.com/CLDMV/droidsock/blob/master/docs/changelog/v2/v2.2.1.md))
 - **v2.2.0** (November 2026) - CLDMV library layout (`src/index.mjs` / `src/index.cjs` entries, tsup-built `dist/`); `@cldmv/droidsock/main` is a deprecated alias of the root ([Changelog](https://github.com/CLDMV/droidsock/blob/master/docs/changelog/v2/v2.2.0.md))
-- **v2.1.0** (October 2026) - device lifecycle events, opt-in auto-reconnect with backoff, TCP keepalive and an optional heartbeat; `engines.node` rose to `>=22.15.0` ([Changelog](https://github.com/CLDMV/droidsock/blob/master/docs/changelog/v2/v2.1.0.md))
 
 📚 **For complete version history and detailed release notes, see the [docs/changelog/](https://github.com/CLDMV/droidsock/tree/master/docs/changelog/) folder.**
 
